@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+body { 
+  background: linear-gradient(135deg, #0f0f14 0%, #1a1a24 100%);
+  min-height: 100vh;
+}
+.glass {
+  background: rgba(255,255,255,0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.card-glow:hover {
+  box-shadow: 0 0 40px rgba(59,130,246,0.15);
+}
